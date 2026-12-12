@@ -167,7 +167,7 @@ export class TrackFavBrowser extends FavBrowserBase {
       this.progressShow();
 
       // spotify premium account (or elevated credentials) required for this function.
-      if (!this.player.isUserProductPremium() && (!this.player.attributes.sp_user_has_web_player_credentials)) {
+      if (!this.player.isUserProductPremium()) {
         throw new Error(ALERT_ERROR_SPOTIFY_PREMIUM_REQUIRED);
       }
 

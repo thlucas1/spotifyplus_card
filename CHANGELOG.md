@@ -6,6 +6,12 @@ Change are listed in reverse chronological order (newest to oldest).
 
 <span class="changelog">
 
+###### [ 1.0.78 ] - 2026/12/11
+
+  * Updated controls that check for `premium` product access to account for unannounced Spotify developer changes made on 2026/12/09.
+  * Updated title formatter option `{player.sp_user_has_desktop_player_auth_token}`; Returns true if Spotify Desktop Player authorization token has been configured for the current UserProfile loginid; otherwise, False.
+  * Removed title formatter option `{player.sp_user_has_web_player_credentials}`.
+
 ###### [ 1.0.77 ] - 2026/09/10
 
   * Replaced various calls to HA media_player functions (e.g. pause, resume, seek, skip next, skip previous) to call the SpotifyPlus integration equivalents, which add support for targeted device id's / names.

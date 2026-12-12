@@ -101,10 +101,10 @@ export declare type SpotifyPlusHassEntityAttributes = HassEntityAttributesMediaP
   sp_user_email?: string;
 
   /**
-   * True if user has Spotify Web player Credentials configured for their Spotify user account; 
+   * True if Spotify Desktop Player authorization token has been configured for the current UserProfile loginid;
    * otherwise, false.
    */
-  sp_user_has_web_player_credentials?: boolean;
+  sp_user_has_desktop_player_auth_token?: boolean;
 
   /**
    * User-id for the active Spotify user account (e.g. "31l77fh76whjfr7987fhebpfhqke").

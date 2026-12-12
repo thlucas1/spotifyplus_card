@@ -2977,7 +2977,7 @@ export class SpotifyPlusService {
     try {
 
       // spotify premium account (or elevated credentials) required for this function.
-      if (!player.isUserProductPremium() && (!player.attributes.sp_user_has_web_player_credentials)) {
+      if (!player.isUserProductPremium()) {
         throw new Error(ALERT_ERROR_SPOTIFY_PREMIUM_REQUIRED);
       }
 
@@ -3068,7 +3068,7 @@ export class SpotifyPlusService {
     try {
 
       // spotify premium account (or elevated credentials) required for this function.
-      if (!player.isUserProductPremium() && (!player.attributes.sp_user_has_web_player_credentials)) {
+      if (!player.isUserProductPremium()) {
         throw new Error(ALERT_ERROR_SPOTIFY_PREMIUM_REQUIRED);
       }
 
@@ -3160,7 +3160,7 @@ export class SpotifyPlusService {
     try {
 
       // spotify premium account (or elevated credentials) required for this function.
-      if (!player.isUserProductPremium() && (!player.attributes.sp_user_has_web_player_credentials)) {
+      if (!player.isUserProductPremium()) {
         throw new Error(ALERT_ERROR_SPOTIFY_PREMIUM_REQUIRED);
       }
 
@@ -3246,7 +3246,7 @@ export class SpotifyPlusService {
     try {
 
       // spotify premium account (or elevated credentials) required for this function.
-      if (!player.isUserProductPremium() && (!player.attributes.sp_user_has_web_player_credentials)) {
+      if (!player.isUserProductPremium()) {
         throw new Error(ALERT_ERROR_SPOTIFY_PREMIUM_REQUIRED);
       }
 
@@ -3315,7 +3315,7 @@ export class SpotifyPlusService {
     try {
 
       // spotify premium account (or elevated credentials) required for this function.
-      if (!player.isUserProductPremium() && (!player.attributes.sp_user_has_web_player_credentials)) {
+      if (!player.isUserProductPremium()) {
         throw new Error(ALERT_ERROR_SPOTIFY_PREMIUM_REQUIRED);
       }
 
@@ -3382,7 +3382,7 @@ export class SpotifyPlusService {
     try {
 
       // spotify premium account (or elevated credentials) required for this function.
-      if (!player.isUserProductPremium() && (!player.attributes.sp_user_has_web_player_credentials)) {
+      if (!player.isUserProductPremium()) {
         throw new Error(ALERT_ERROR_SPOTIFY_PREMIUM_REQUIRED);
       }
 
@@ -3454,7 +3454,7 @@ export class SpotifyPlusService {
     try {
 
       // spotify premium account (or elevated credentials) required for this function.
-      if (!player.isUserProductPremium() && (!player.attributes.sp_user_has_web_player_credentials)) {
+      if (!player.isUserProductPremium()) {
         throw new Error(ALERT_ERROR_SPOTIFY_PREMIUM_REQUIRED);
       }
 
@@ -3514,7 +3514,7 @@ export class SpotifyPlusService {
     try {
 
       // spotify premium account (or elevated credentials) required for this function.
-      if (!player.isUserProductPremium() && (!player.attributes.sp_user_has_web_player_credentials)) {
+      if (!player.isUserProductPremium()) {
         throw new Error(ALERT_ERROR_SPOTIFY_PREMIUM_REQUIRED);
       }
 
@@ -3572,7 +3572,7 @@ export class SpotifyPlusService {
     try {
 
       // spotify premium account (or elevated credentials) required for this function.
-      if (!player.isUserProductPremium() && (!player.attributes.sp_user_has_web_player_credentials)) {
+      if (!player.isUserProductPremium()) {
         throw new Error(ALERT_ERROR_SPOTIFY_PREMIUM_REQUIRED);
       }
 
@@ -3659,7 +3659,7 @@ export class SpotifyPlusService {
     try {
 
       // spotify premium account (or elevated credentials) required for this function.
-      if (!player.isUserProductPremium() && (!player.attributes.sp_user_has_web_player_credentials)) {
+      if (!player.isUserProductPremium()) {
         throw new Error(ALERT_ERROR_SPOTIFY_PREMIUM_REQUIRED);
       }
 
@@ -5081,7 +5081,7 @@ export class SpotifyPlusService {
   ): Promise<void> {
 
     // spotify premium account (or elevated credentials) required for this function.
-    if (!player.isUserProductPremium() && (!player.attributes.sp_user_has_web_player_credentials)) {
+    if (!player.isUserProductPremium()) {
       throw new Error(ALERT_ERROR_SPOTIFY_PREMIUM_REQUIRED);
     }
 
@@ -5162,7 +5162,7 @@ export class SpotifyPlusService {
 
       // spotify premium account (or elevated credentials) required for device default function.
       // we still want to honor the turn_on call portion though.
-      if (player.isUserProductPremium() || player.attributes.sp_user_has_web_player_credentials) {
+      if (player.isUserProductPremium()) {
         await this.PlayerTransferPlayback(player, this.config.deviceDefaultId, true);
       }
     }
@@ -5179,7 +5179,7 @@ export class SpotifyPlusService {
   public async volume_mute(player: MediaPlayer, muteVolume: boolean) {
 
     // spotify premium account (or elevated credentials) required for this function.
-    if (!player.isUserProductPremium() && (!player.attributes.sp_user_has_web_player_credentials)) {
+    if (!player.isUserProductPremium()) {
       throw new Error(ALERT_ERROR_SPOTIFY_PREMIUM_REQUIRED);
     }
 
@@ -5221,7 +5221,7 @@ export class SpotifyPlusService {
   public async volume_set(player: MediaPlayer, volumePercent: number) {
 
     // spotify premium account (or elevated credentials) required for this function.
-    if (!player.isUserProductPremium() && (!player.attributes.sp_user_has_web_player_credentials)) {
+    if (!player.isUserProductPremium()) {
       throw new Error(ALERT_ERROR_SPOTIFY_PREMIUM_REQUIRED);
     }
 
@@ -5302,7 +5302,7 @@ export class SpotifyPlusService {
   ): Promise<void> {
 
     // spotify premium account (or elevated credentials) required for this function.
-    if (!player.isUserProductPremium() && (!player.attributes.sp_user_has_web_player_credentials)) {
+    if (!player.isUserProductPremium()) {
       throw new Error(ALERT_ERROR_SPOTIFY_PREMIUM_REQUIRED);
     }
 

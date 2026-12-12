@@ -286,7 +286,7 @@ export function formatPlayerInfo(
     text = text.replace("{player.sp_user_country}", player.attributes.sp_user_country || '');
     text = text.replace("{player.sp_user_display_name}", player.attributes.sp_user_display_name || '');
     text = text.replace("{player.sp_user_email}", player.attributes.sp_user_email || '');
-    text = text.replace("{player.sp_user_has_web_player_credentials}", player.attributes.sp_user_has_web_player_credentials + '');
+    text = text.replace("{player.sp_user_has_desktop_player_auth_token}", player.attributes.sp_user_has_desktop_player_auth_token + '');
     text = text.replace("{player.sp_user_id}", player.attributes.sp_user_id || '');
     text = text.replace("{player.sp_user_product}", player.attributes.sp_user_product || '');
     text = text.replace("{player.sp_user_uri}", player.attributes.sp_user_uri || '');
