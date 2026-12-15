@@ -6,6 +6,10 @@ Change are listed in reverse chronological order (newest to oldest).
 
 <span class="changelog">
 
+###### [ 1.0.79 ] - 2026/12/15
+
+  * Updated editor controls to display boolean switch settings closer together to save display space.
+
 ###### [ 1.0.78 ] - 2026/12/11
 
   * Updated controls that check for `premium` product access to account for unannounced Spotify developer changes made on 2026/12/09.

@@ -155,9 +155,13 @@ class Form extends BaseEditor {
               const haFormField = grandChild.shadowRoot?.firstElementChild;
               //console.log("HA-SELECTOR-BOOLEAN first element = %s", JSON.stringify(haFormField?.tagName));
               if (haFormField?.tagName == "HA-FORMFIELD") {
+                // HA versions prior to 2026-11 use HA-FORMFIELD for switch settings.
                 haFormField.setAttribute("style", "min-height: var(--ha-form-style-selector-boolean-min-height, 56px);");
+              } else if (haFormField?.tagName == "HA-SWITCH") {
+                // HA versions after 2026-11 use HA-SWITCH for switch settings.
+                haFormField.setAttribute("style", "min-height: var(--ha-form-style-selector-boolean-min-height, 40px);");
               } else {
-                console.log("%c HA-SELECTOR underlying type was not styled: %s", "color:red", child.tagName);
+                console.log("%c HA-SELECTOR underlying type was not styled: %s", "color:red", haFormField?.tagName);
               }
             }
 
@@ -172,7 +176,14 @@ class Form extends BaseEditor {
           child.setAttribute("style", "margin-bottom: var(--ha-form-style-multiselect-margin-bottom, 24px); --mdc-menu-item-height: 2.5rem;");
 
         } else if (child.tagName == "HA-FORM-INTEGER") {
-          child.setAttribute("style", "margin-bottom: var(--ha-form-style-integer-margin-bottom, 24px);");
+          child.setAttribute("style", "margin-bottom: var(--ha-form-style-integer-margin-bottom, 24px); min-height: 40px;");
+          // HA-FORM-INTEGER contains HA-SLIDER directly.
+          const haSlider = child.shadowRoot?.querySelector("ha-slider");
+          if (haSlider) {
+            haSlider.setAttribute("style", "padding-top: 10px; margin-left: 8px; margin-right: 8px;");
+          } else {
+            //console.log("%c HA-FORM-INTEGER: HA-SLIDER not found", "color:red");
+          }
 
         } else {
           console.log("%c _styleRenderRootElements (editor-form) - did not style %s element", "color:red", child.tagName);
